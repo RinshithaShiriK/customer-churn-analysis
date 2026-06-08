@@ -1,0 +1,5 @@
+PaymentMethod,No,Yes
+Bank transfer (automatic),1284,258
+Credit card (automatic),1289,232
+Electronic check,1294,1071
+Mailed check,1296,308
